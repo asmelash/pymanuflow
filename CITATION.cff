@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use PyManuFlow in your work, please cite it as below."
+title: "PyManuFlow: a reproducible Python workflow from study scripts to a compiled manuscript"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Haftu
+    given-names: Asmelash
+    affiliation: "Indian Institute of Technology Bombay, Mumbai, India"
+repository-code: "https://github.com/YOUR-USERNAME/pymanuflow"
+keywords:
+  - reproducible research
+  - research automation
+  - lattice Boltzmann method
+  - discrete element method
+  - LaTeX
