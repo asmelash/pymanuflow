@@ -2,7 +2,7 @@
 
 **Research Manuscript Automation: a reproducible Python workflow**
 
-[![CI](https://github.com/YOUR-USERNAME/pymanuflow/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/pymanuflow/actions/workflows/ci.yml)
+[![CI](https://github.com/asmelash/pymanuflow/actions/workflows/ci.yml/badge.svg)](https://github.com/asmelash/pymanuflow/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
@@ -20,7 +20,7 @@ See [`docs/example_paper.pdf`](docs/example_paper.pdf) for the result.
 ## Quickstart (about one minute)
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/pymanuflow.git
+git clone https://github.com/asmelash/pymanuflow.git
 cd pymanuflow
 pip install -r requirements.txt
 python check_setup.py            # runs every study on its own: PASS / FAIL per study
